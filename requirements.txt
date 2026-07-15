@@ -1,0 +1,4 @@
+# Dependencias Python del proyecto
+numpy>=1.19
+pandas>=1.1
+matplotlib>=3.3

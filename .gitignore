@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Mininet y archivos temporales
+*.log
+*.tmp
+*.pid
+*.out
+*.pcap
+*.pcapng
+
+# Resultados temporales de pruebas
+iperf*.json
+iperf*.txt
+ping*.txt
+
+# Copias de seguridad
+*.bak
+*.backup
