@@ -9,13 +9,16 @@ PAR="${PAR:-4}"
 MODE="${MODE:-stp}"
 LOSS_LS="${LOSS_LS:-0.2}"
 
-RESULTS_DIR="$PROJECT_ROOT/results"
+RUN_ROOT="${RUN_ROOT:-$PROJECT_ROOT}"
+mkdir -p "$RUN_ROOT"
+RUN_ROOT="$(cd "$RUN_ROOT" && pwd)"
+RESULTS_DIR="$RUN_ROOT/results"
 LOG_DIR="$RESULTS_DIR/logs"
 
 mkdir -p "$RESULTS_DIR"
 mkdir -p "$LOG_DIR"
 
-cd "$PROJECT_ROOT"
+cd "$RUN_ROOT"
 
 echo "=============================================="
 echo "Hybrid Data Center Leaf-Spine Simulator"

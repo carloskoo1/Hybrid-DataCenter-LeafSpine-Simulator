@@ -1,0 +1,25 @@
+{
+  "energia": {
+    "carga_ti_kw": "37.35",
+    "horas_anuales": 8760,
+    "tarifa_usd_kwh": "0.15",
+    "escenarios": [
+      {"escenario": "E0", "pue_supuesto": "2.10", "disponibilidad_supuesta_pct": "99.70"},
+      {"escenario": "E1", "pue_supuesto": "1.60", "disponibilidad_supuesta_pct": "99.95"},
+      {"escenario": "E2", "pue_supuesto": "1.50", "disponibilidad_supuesta_pct": "99.975"}
+    ]
+  },
+  "finanzas": {
+    "horizonte_anios": 10,
+    "capex_pen": 1246000,
+    "reposiciones_pen": {"5": 123000, "7": 248000},
+    "crecimiento_anual": "0.03",
+    "tasa_descuento": "0.11",
+    "tipo_cambio_pen_por_usd": "3.80",
+    "perfiles": [
+      {"tco_anual_usd": 120000, "reduccion_supuesta": "0.17"},
+      {"tco_anual_usd": 215000, "reduccion_supuesta": "0.22"}
+    ],
+    "factores_beneficio": {"Conservador": "0.80", "Base": "1.00", "Favorable": "1.20"}
+  }
+}

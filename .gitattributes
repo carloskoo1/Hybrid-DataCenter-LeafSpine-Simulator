@@ -1,0 +1,3 @@
+# Preserve the bytes of the historical CSVs cited by Git object ID in the thesis.
+results/S[012].csv -text
+results/tabla_bench_fase2.csv -text

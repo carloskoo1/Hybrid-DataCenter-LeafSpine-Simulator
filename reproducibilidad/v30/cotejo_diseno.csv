@@ -1,0 +1,4 @@
+dominio,sedes_con_medida_documentada,sedes_con_ausencia_o_disposicion_no_equivalente_descrita,sedes_con_evidencia_insuficiente,especificacion_anteproyecto,verificacion_pendiente
+Redundancia eléctrica,3,3,2,Dos cadenas A/B con UPS modulares,Unifilar cargas autonomía e independencia física
+Climatización N+1,1,0,7,Cuatro unidades de 35 kW sensibles netos y 105 kW disponibles ante falla,Cargas térmicas auxiliares y capacidad en sitio
+Distribución óptica A/B,3,3,2,Rutas A/B en el esquema MDA–HDA–EDA,Planos detallados separación física y presupuesto óptico

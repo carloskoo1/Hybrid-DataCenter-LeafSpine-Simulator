@@ -2,7 +2,17 @@
 
 Scientific simulation environment developed to evaluate the operational performance and resilience of a centralized-hybrid data center network architecture.
 
-The simulator implements a redundant Layer 2 leaf-spine topology using Mininet and Open vSwitch. It measures latency, packet loss, TCP throughput and service recovery after controlled link failures.
+The original simulator implements a redundant Layer 2 leaf-spine topology using Mininet and Open vSwitch. The repository also includes the archived A1–B1 continuity pilot and the inputs for the thesis calculations.
+
+## Samuel Ramos Alva thesis V30
+
+The [reproduction guide in Spanish](reproducibilidad/v30/README.md) maps the archived CSVs and packet traces to the thesis tables and provides instructions for rerunning the two emulations. To regenerate the numerical tables with Python 3 and its standard library, run:
+
+```bash
+python3 scripts/reproducir_v30.py --salida salidas_v30
+```
+
+The verifier checks the historical Git object IDs and the A1–B1 archive's SHA-256, then recalculates packet delivery, energy and availability scenarios, and the reference cash flow. New network runs use separate output directories.
 
 ## Research context
 
@@ -44,19 +54,19 @@ The complete topology operates without injected failures. This scenario provides
 
 ### S1 — Failure of link l1-s1
 
-The link between leaf switch `l1` and spine switch `s1` is disabled. The simulator measures packet loss and service recovery after STP reconvergence.
+The link between leaf switch `l1` and spine switch `s1` is disabled. The simulator starts ICMP probes after the cut and records the interval until the first successful response.
 
 ### S2 — Failure of link l2-s2
 
-The link between leaf switch `l2` and spine switch `s2` is disabled. The simulator measures recovery through the redundant path available in the topology.
+The link between leaf switch `l2` and spine switch `s2` is disabled and the same post-cut probe is applied. The active forwarding path at the instant of the cut is unknown in the historical CSVs.
 
 ## Measured metrics
 
 - Median round-trip time: RTT p50.
 - 95th percentile round-trip time: RTT p95.
-- Packet loss percentage.
-- TCP throughput using `iperf3`.
-- Service recovery time after link failure.
+- ICMP packet loss percentage in nominal operation or before the cut.
+- TCP throughput using `iperf3` in nominal operation or after the post-cut probe.
+- Interval from the start of post-cut ICMP probing to the first response.
 
 ## Requirements
 
@@ -74,7 +84,7 @@ The link between leaf switch `l2` and spine switch `s2` is disabled. The simulat
 Clone the repository and enter the project directory:
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/carloskoo1/Hybrid-DataCenter-LeafSpine-Simulator.git
 cd Hybrid-DataCenter-LeafSpine-Simulator
 ```
 
@@ -93,10 +103,10 @@ python3 -m pip install --user -r requirements.txt
 
 ## Running the complete experiment
 
-Execute all three scenarios:
+Execute all three scenarios on a dedicated lab VM. The runner's cleanup can remove other Mininet and Open vSwitch resources on that VM. Use a fresh output directory to keep the archived CSVs intact:
 
 ```bash
-./scripts/run_all.sh
+RUN_ROOT="$(mktemp -d)" ./scripts/run_all.sh
 ```
 
 Default parameters:
@@ -111,15 +121,17 @@ LOSS_LS=0.2
 A custom execution can be performed as follows:
 
 ```bash
-DUR=20 PAR=2 MODE=stp LOSS_LS=0.2 ./scripts/run_all.sh
+RUN_ROOT="$(mktemp -d)" DUR=20 PAR=2 MODE=stp LOSS_LS=0.2 ./scripts/run_all.sh
 ```
 
 ## Running the simulator directly
 
-Execute all scenarios:
+From the repository root on the same dedicated VM, execute all scenarios in a new working directory:
 
 ```bash
-sudo python3 scripts/dc_sim_fase2.py \
+repo="$PWD"
+cd "$(mktemp -d)"
+sudo python3 "$repo/scripts/dc_sim_fase2.py" \
     --mode stp \
     --all \
     --dur 30 \
@@ -127,7 +139,7 @@ sudo python3 scripts/dc_sim_fase2.py \
     --loss-ls 0.2
 ```
 
-Display the available parameters:
+Display the available parameters from the repository root:
 
 ```bash
 python3 scripts/dc_sim_fase2.py --help
@@ -135,7 +147,7 @@ python3 scripts/dc_sim_fase2.py --help
 
 ## Output files
 
-Generated files are stored in `results/`:
+Generated files are stored under `$RUN_ROOT/results/` when running the wrapper. The tracked `results/` directory contains the historical evidence:
 
 ```text
 results/
@@ -153,9 +165,9 @@ results/
 
 ## Example results
 
-The following values correspond to one experimental execution:
+The following values are the fourth data row of each archived CSV, also recorded in `tabla_bench_fase2.csv`. The thesis presents all four rows and separately identifies the third data row. The archive does not establish a common run ID across scenarios.
 
-| Scenario | RTT p50 (ms) | RTT p95 (ms) | Loss (%) | Throughput (Mbps) | Failover (s) |
+| Scenario | RTT p50 (ms) | RTT p95 (ms) | Pre-cut or nominal ICMP loss (%) | Throughput (Mbps) | First post-cut ICMP (s) |
 |---|---:|---:|---:|---:|---:|
 | S0 | 12.60 | 13.00 | 0.00 | 263.37 | N/A |
 | S1 | 12.80 | 13.60 | 5.00 | 289.46 | 12.56 |
@@ -167,7 +179,7 @@ For scientific analysis, each scenario should be repeated under equivalent condi
 
 ## Regenerating figures
 
-The table and figures can be regenerated from existing CSV files without rerunning Mininet:
+The legacy plotting utility selects the first row of each CSV. Run it in a separate checkout because it writes to that checkout's `results/` directory. For the numerical tables in V30, use `scripts/reproducir_v30.py`.
 
 ```bash
 python3 scripts/fase2_make_all.py
@@ -175,7 +187,7 @@ python3 scripts/fase2_make_all.py
 
 ## Cleaning Mininet and Open vSwitch
 
-If a simulation is interrupted, execute:
+If a simulation is interrupted in a dedicated lab VM, execute:
 
 ```bash
 ./scripts/cleanup.sh
