@@ -228,6 +228,6 @@ Special attention should be given to:
 - Repository organization and reproducibility update: 2026
 
 
-## Materiales de la tesis V39
+## Materiales de la tesis V43
 
-[Anexos 2–5: formatos, consolidados y caso hospitalario reproducible](reproducibilidad/v39/README.md). Incluye formatos reconstruidos identificados como tales, fuentes de las transcripciones y verificación SHA-256. Los materiales V30 y resultados históricos se conservan.
+[Anexos 2–5: formatos, consolidados y verificadores](reproducibilidad/v39/README.md). Incluye formatos reconstruidos identificados como tales, fuentes de las transcripciones y verificación SHA-256. La carpeta histórica `v39` conserva su ruta. El [caso hospitalario vigente para V43](reproducibilidad/v39/caso_hospital/CASO_HOSPITAL_REPLICA.zip) se reproduce extrayendo el ZIP y ejecutando `python replicar.py`. Los materiales V30 y resultados históricos se conservan.
