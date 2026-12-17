@@ -226,3 +226,8 @@ Special attention should be given to:
 - Simulator version: 4.2
 - Initial development year: 2025
 - Repository organization and reproducibility update: 2026
+
+
+## Materiales de la tesis V39
+
+[Anexos 2–5: formatos, consolidados y caso hospitalario reproducible](reproducibilidad/v39/README.md). Incluye formatos reconstruidos identificados como tales, fuentes de las transcripciones y verificación SHA-256. Los materiales V30 y resultados históricos se conservan.

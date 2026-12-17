@@ -1,0 +1,50 @@
+[
+  {
+    "archivo": "datos_derivados/piloto_checklist.csv",
+    "fuente": "V39, Tabla XXXVIII",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 5
+  },
+  {
+    "archivo": "datos_derivados/piloto_potencias.csv",
+    "fuente": "V39, Tabla XXXIX",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 1
+  },
+  {
+    "archivo": "datos_derivados/piloto_tco_actual.csv",
+    "fuente": "V39, Tabla XL",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 5
+  },
+  {
+    "archivo": "datos_derivados/piloto_tco_propuesto.csv",
+    "fuente": "V39, Tabla XLI",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 5
+  },
+  {
+    "archivo": "datos_derivados/piloto_qc_agregado.csv",
+    "fuente": "V39, Tabla XLIII",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 3
+  },
+  {
+    "archivo": "datos_derivados/seleccion_documental.csv",
+    "fuente": "V39, Tabla XLV",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 13
+  },
+  {
+    "archivo": "datos_derivados/potencia_diagnostica.csv",
+    "fuente": "V39, Tabla XLVI",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 8
+  },
+  {
+    "archivo": "datos_derivados/tco_institucional.csv",
+    "fuente": "V39, Tabla XLVIII",
+    "tipo": "Transcripción de consolidado; no ficha de campo original",
+    "filas_datos": 8
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "instrumento": "Checklist",
+  "codigo": "F0-CH-001",
+  "estado": "Formato reconstruido para consulta y reutilización desde Tabla II y metodología V39; no es la hoja original ni una ficha aplicada",
+  "campos": [
+    {
+      "campo": "registro_id",
+      "valor": null
+    },
+    {
+      "campo": "sede_codigo",
+      "valor": null
+    },
+    {
+      "campo": "dominio",
+      "valor": null
+    },
+    {
+      "campo": "criterio",
+      "valor": null
+    },
+    {
+      "campo": "referencia_normativa",
+      "valor": null
+    },
+    {
+      "campo": "evidencia_id",
+      "valor": null
+    },
+    {
+      "campo": "condicion_documental",
+      "valor": null
+    },
+    {
+      "campo": "valor_piloto",
+      "valor": null
+    },
+    {
+      "campo": "observacion",
+      "valor": null
+    }
+  ],
+  "reglas": "Condición: presencia documentada, carencia documentada o evidencia insuficiente. En piloto: 1, 0.5 o 0; vacío para insuficiencia. No certifica una norma."
+}

@@ -1,0 +1,44 @@
+{
+  "instrumento": "Resumen_F0",
+  "codigo": "F0-RS-001",
+  "estado": "Formato reconstruido para consulta y reutilización desde Tabla II y metodología V39; no es la hoja original ni una ficha aplicada",
+  "campos": [
+    {
+      "campo": "codigo",
+      "valor": null
+    },
+    {
+      "campo": "version",
+      "valor": null
+    },
+    {
+      "campo": "objetivo",
+      "valor": null
+    },
+    {
+      "campo": "entorno",
+      "valor": null
+    },
+    {
+      "campo": "fecha",
+      "valor": null
+    },
+    {
+      "campo": "investigador",
+      "valor": null
+    },
+    {
+      "campo": "alcance",
+      "valor": null
+    },
+    {
+      "campo": "resultado",
+      "valor": null
+    },
+    {
+      "campo": "evidencia_id",
+      "valor": null
+    }
+  ],
+  "reglas": "Metadatos del registro; no completar fechas ni responsables por inferencia."
+}

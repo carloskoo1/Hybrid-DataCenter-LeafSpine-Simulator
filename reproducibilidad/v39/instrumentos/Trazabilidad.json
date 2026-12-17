@@ -1,0 +1,44 @@
+{
+  "instrumento": "Trazabilidad",
+  "codigo": "F0-TR-001",
+  "estado": "Formato reconstruido para consulta y reutilización desde Tabla II y metodología V39; no es la hoja original ni una ficha aplicada",
+  "campos": [
+    {
+      "campo": "registro_id",
+      "valor": null
+    },
+    {
+      "campo": "fuente",
+      "valor": null
+    },
+    {
+      "campo": "archivo",
+      "valor": null
+    },
+    {
+      "campo": "version",
+      "valor": null
+    },
+    {
+      "campo": "fecha",
+      "valor": null
+    },
+    {
+      "campo": "responsable",
+      "valor": null
+    },
+    {
+      "campo": "sha256",
+      "valor": null
+    },
+    {
+      "campo": "ubicacion",
+      "valor": null
+    },
+    {
+      "campo": "estado_evidencia",
+      "valor": null
+    }
+  ],
+  "reglas": "Cada fila debe localizar la fuente. No reconstruir firmas, autorizaciones ni visitas."
+}

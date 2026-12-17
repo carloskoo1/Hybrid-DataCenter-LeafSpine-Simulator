@@ -1,0 +1,48 @@
+{
+  "instrumento": "Inventario",
+  "codigo": "F0-IN-001",
+  "estado": "Formato reconstruido para consulta y reutilización desde Tabla II y metodología V39; no es la hoja original ni una ficha aplicada",
+  "campos": [
+    {
+      "campo": "registro_id",
+      "valor": null
+    },
+    {
+      "campo": "sede_codigo",
+      "valor": null
+    },
+    {
+      "campo": "activo_codigo",
+      "valor": null
+    },
+    {
+      "campo": "tipo",
+      "valor": null
+    },
+    {
+      "campo": "cantidad",
+      "valor": null
+    },
+    {
+      "campo": "capacidad",
+      "valor": null
+    },
+    {
+      "campo": "unidad",
+      "valor": null
+    },
+    {
+      "campo": "condicion",
+      "valor": null
+    },
+    {
+      "campo": "fuente",
+      "valor": null
+    },
+    {
+      "campo": "evidencia_id",
+      "valor": null
+    }
+  ],
+  "reglas": "Inventario documental. No publicar credenciales, números personales ni detalles de acceso."
+}

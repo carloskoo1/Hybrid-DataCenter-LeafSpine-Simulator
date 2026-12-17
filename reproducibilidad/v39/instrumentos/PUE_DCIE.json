@@ -1,0 +1,44 @@
+{
+  "instrumento": "PUE_DCIE",
+  "codigo": "F0-PUE-001",
+  "estado": "Formato reconstruido para consulta y reutilización desde Tabla II y metodología V39; no es la hoja original ni una ficha aplicada",
+  "campos": [
+    {
+      "campo": "registro_id",
+      "valor": null
+    },
+    {
+      "campo": "sede_codigo",
+      "valor": null
+    },
+    {
+      "campo": "potencia_total_kw",
+      "valor": null
+    },
+    {
+      "campo": "potencia_ti_kw",
+      "valor": null
+    },
+    {
+      "campo": "procedencia_lectura_o_estimacion",
+      "valor": null
+    },
+    {
+      "campo": "limite_medicion",
+      "valor": null
+    },
+    {
+      "campo": "fecha_hora",
+      "valor": null
+    },
+    {
+      "campo": "periodo",
+      "valor": null
+    },
+    {
+      "campo": "evidencia_id",
+      "valor": null
+    }
+  ],
+  "reglas": "Cociente de potencia = total/TI; DCiE = TI/total. TI debe ser positiva. No denominar PUE anual homologado sin energía, periodo y límites comparables."
+}

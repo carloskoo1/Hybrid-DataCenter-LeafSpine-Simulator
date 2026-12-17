@@ -1,0 +1,56 @@
+{
+  "instrumento": "TCO",
+  "codigo": "F0-TCO-001",
+  "estado": "Formato reconstruido para consulta y reutilización desde Tabla II y metodología V39; no es la hoja original ni una ficha aplicada",
+  "campos": [
+    {
+      "campo": "registro_id",
+      "valor": null
+    },
+    {
+      "campo": "sede_codigo",
+      "valor": null
+    },
+    {
+      "campo": "escenario",
+      "valor": null
+    },
+    {
+      "campo": "moneda",
+      "valor": null
+    },
+    {
+      "campo": "periodo",
+      "valor": null
+    },
+    {
+      "campo": "energia",
+      "valor": null
+    },
+    {
+      "campo": "mantenimiento",
+      "valor": null
+    },
+    {
+      "campo": "licencias",
+      "valor": null
+    },
+    {
+      "campo": "personal",
+      "valor": null
+    },
+    {
+      "campo": "otras_partidas",
+      "valor": null
+    },
+    {
+      "campo": "base_estimacion",
+      "valor": null
+    },
+    {
+      "campo": "evidencia_id",
+      "valor": null
+    }
+  ],
+  "reglas": "Sumar partidas compatibles en moneda y periodo. Distinguir estimado y observado; no convertir faltantes en cero."
+}

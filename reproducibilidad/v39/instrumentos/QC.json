@@ -1,0 +1,52 @@
+{
+  "instrumento": "QC",
+  "codigo": "F0-QC-001",
+  "estado": "Formato reconstruido para consulta y reutilización desde Tabla II y metodología V39; no es la hoja original ni una ficha aplicada",
+  "campos": [
+    {
+      "campo": "registro_id",
+      "valor": null
+    },
+    {
+      "campo": "campos_requeridos",
+      "valor": null
+    },
+    {
+      "campo": "campos_completos",
+      "valor": null
+    },
+    {
+      "campo": "reglas_aplicables",
+      "valor": null
+    },
+    {
+      "campo": "reglas_satisfechas",
+      "valor": null
+    },
+    {
+      "campo": "registros_revisados",
+      "valor": null
+    },
+    {
+      "campo": "registros_trazables",
+      "valor": null
+    },
+    {
+      "campo": "CI_pct",
+      "valor": null
+    },
+    {
+      "campo": "CO_pct",
+      "valor": null
+    },
+    {
+      "campo": "TR_pct",
+      "valor": null
+    },
+    {
+      "campo": "evidencia_id",
+      "valor": null
+    }
+  ],
+  "reglas": "Propuesta de cálculo explícita: CI=100*completos/requeridos; CO=100*satisfechas/aplicables; TR=100*trazables/revisados. Denominador cero o desconocido: no calculable. Umbrales de la tesis: 90/95/95 %. No se recuperaron denominadores históricos."
+}

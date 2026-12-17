@@ -1,0 +1,6 @@
+Dominio,Nivel de cumplimiento,Observación
+Energía,"✘ (0,0)",Falta redundancia efectiva en UPS y monitoreo térmico.
+HVAC,"± (0,5)",Climatización de precisión parcial.
+Cableado,"✘ (0,0)",Mixto Cat 5e/6 sin certificación completa.
+Seguridad,"± (0,5)","Control de acceso y CCTV presentes, pero sin registro automatizado."
+Monitoreo,"✘ (0,0)",No se dispone de sensores ambientales por rack.
